@@ -1,12 +1,12 @@
 {
   "heartbeat": {
     "last_dispatch": "2027-01-02T08:26:09Z",
-    "last_status": "dispatched",
-    "last_failed": "2027-01-01T12:42:07Z",
-    "total_runs": 33,
+    "last_status": "failed",
+    "last_failed": "2027-01-02T08:30:17Z",
+    "total_runs": 34,
     "total_successes": 0,
-    "total_failures": 33,
-    "consecutive_failures": 33,
+    "total_failures": 34,
+    "consecutive_failures": 34,
     "success_rate": 0,
     "last_error": "hermes: hermes exited 2:"
   }
